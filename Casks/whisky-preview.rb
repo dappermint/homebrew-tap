@@ -1,6 +1,6 @@
 cask "whisky-preview" do
-  version "2026.8.47"
-  sha256 "fc6da917c44a888f5d170623a083138f0514d994f7094398669224ce0834962f"
+  version "2026.12.1"
+  sha256 "ef9eafaf4d51351e5426052cf46ac7e4ce8ff1906bc890e5e6bb39407441a443"
 
   url "https://github.com/dappermint/Whisky/releases/download/app-v#{version}/Whisky-Preview-#{version}.dmg"
   name "Whisky Preview"
