@@ -1,6 +1,6 @@
 cask "pixeldish" do
-  version "0.9.9"
-  sha256 "dd3c8fbfae9ae645fa7d4248ff484f5937b4e0515477c7de8e037a993f954455"
+  version "1.0.0"
+  sha256 "651c82df7db41bdcd9b7449fe14b6d976749c0cc8ba9ff0408f473e2019312c6"
 
   url "https://github.com/dappermint/pixeldish/releases/download/v#{version}/Pixeldish-#{version}.dmg"
   name "Pixeldish"
@@ -12,7 +12,8 @@ cask "pixeldish" do
     strategy :github_latest
   end
 
-  depends_on macos: :sonoma
+  depends_on arch: :arm64
+  depends_on macos: :tahoe
 
   app "Pixeldish.app"
 
