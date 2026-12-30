@@ -33,10 +33,20 @@ edited by hand.
 
 | cask | what it is |
 | --- | --- |
+| [doggirl](https://github.com/dappermint/doggirl) | Performance-focused fork of the Ladybird web browser for Apple Silicon |
 | [pixeldish](https://github.com/dappermint/pixeldish) | Dithered procedural wallpapers in the menu bar |
 | [sideloadly](https://sideloadly.io) | Sideload iOS apps onto iPhone, iPad and Apple Silicon Macs |
 | [snoop](https://github.com/dappermint/snoop) | Mac-first Spotify client and Spotify Connect receiver |
 | [whisky-preview](https://github.com/dappermint/Whisky) | Development fork of Whisky, a Wine wrapper for running Windows apps |
+
+Doggirl requires macOS 14.4 or later on Apple Silicon. The pre-alpha app is
+ad hoc signed and has not been notarised by Apple.
+
+```sh
+brew tap dappermint/tap
+brew trust --cask dappermint/tap/doggirl
+brew install --cask dappermint/tap/doggirl
+```
 
 Sideloadly is an unsigned x86_64 build served from an unversioned url, so the
 cask clears the quarantine flag on install, needs Rosetta 2, and skips the
