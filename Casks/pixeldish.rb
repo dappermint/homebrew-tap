@@ -1,6 +1,6 @@
 cask "pixeldish" do
-  version "1.0.0"
-  sha256 "651c82df7db41bdcd9b7449fe14b6d976749c0cc8ba9ff0408f473e2019312c6"
+  version "1.0.1"
+  sha256 "9af4a7fc63805e09e10b7b8363a33549e60449f9f93da58a2e301313a5e303e5"
 
   url "https://github.com/dappermint/pixeldish/releases/download/v#{version}/Pixeldish-#{version}.dmg"
   name "Pixeldish"
